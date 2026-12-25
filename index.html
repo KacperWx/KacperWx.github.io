@@ -56,6 +56,7 @@ footer{padding:3rem 0;color:var(--mute)}
     <p>I’m a first-year BSc Data Science student based in the Bristol area, with a focus on tropical meteorology.</p>
     <p>My focus lies primarily in Mediterranean tropical-like cyclones and tropical systems in abnormal regions. I have conducted and continue to conduct research into the former, and these projects can be found above. A milestone that I'm aiming to reach in the near future is the creation of a professional, unified dataset of Mediterranean tropical-like cyclone best tracks dating back to the beginning of the satellite era, inspired by the Southwest Pacific Enhanced Archive of Tropical Cyclones (SPEArTC).</p>
   </section>
+  <section id="social"><h2>Social media</h2><div data-list="social"></div></section>
   <section id="contact"><h2>Contact</h2>
     <article><h3>GitHub</h3><p>Repositories for my projects.</p><a class="act" href="https://github.com/KacperWx">View profile</a></article>
   </section>
@@ -68,13 +69,17 @@ footer{padding:3rem 0;color:var(--mute)}
    To publish a file, upload it to a "docs" folder and set link, e.g. "docs/cv.pdf".
    An empty link shows "Coming soon". */
 const work = {
+social: [
+  {title:"Twitter", text:"X", link:"", action:"View X page"},
+  {title:"YouTube", text:"YouTube", link:"", action:"View channel"}
+],
   research: [
     {title:"Mediterranean tropical-like cyclone case study, Avgi 2024", text:"United Kingdom Level 3 Extended Project Qualification submission on the evolution of Mediterranean tropical-like cyclone Avgi.", link:"docs/Evolution of a Mediterranean tropical-like cyclone in the Eastern Mediterranean Sea in early February 2024.pdf", action:"Read paper"},
     {title:"Mediterranean tropical-like cyclone case study, Hannelore 2023", text:"Analysis of a late January 2023 Adriatic Sea tropical-like cyclone (Hannelore)", link:"", action:"Read paper"}
   ],
   projects: [
-    {title:"Extended-range cyclone prediction model", text:"Machine learning model for predicting cyclones at extended range, built as Computer Science coursework.", link:"", action:"View project"},
-    {title:"Meteorology Academy", text:"An independent meteorology education website with interactive lessons, built in HTML and JavaScript with Firebase.", link:"", action:"View code"}
+    {title:"Extended-range cyclone prediction model", text:"Machine learning model for predicting cyclones at extended range, built for the A-Level Computer Science Non-Examined Assessment (AQA)", link:"", action:"View project"},
+    {title:"Meteorology Academy", text:"An independent meteorology education website with interactive lessons, built in HTML and JavaScript with Google Firebase.", link:"", action:"View code"}
   ],
   documents: [
     {title:"Curriculum vitae", text:"Education, experience and skills.", link:"", action:"Open CV"}
