@@ -82,7 +82,7 @@ const work = {
 
 for (const box of document.querySelectorAll("[data-list]")) {
   for (const item of work[box.dataset.list]) {
-    const row = document.createElement("article");
+    const row = box.appendChild(document.createElement("article"));
     const add = (tag, text) => {
       const el = row.appendChild(document.createElement(tag));
       el.textContent = text;
